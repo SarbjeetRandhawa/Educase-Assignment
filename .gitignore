@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+.env
+.netlify/
+.vercel/
+.vscode/
+.DS_Store
+*.log
